@@ -6,7 +6,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-antonsatt.com-000?style=flat&logo=googlechrome&logoColor=white)](https://antonsatt.com)
 [![AWS Certified Cloud Practitioner](./profile/aws-cert.svg)](https://www.credly.com/badges/0e0e2694-9ed1-495e-ac3a-e6412499eb08)
 
-I build internal developer platforms. At Samhall AB, a Swedish state-owned company with more than 20,000 employees, I designed the self-service flow that gives a team a repository with shared standards and a secure Azure environment in about seven minutes after one approval, and I am the technical owner of our Backstage developer portal. [How it works →](https://antonsatt.com/platform-work.html)
+I build internal developer platforms. At Samhall AB, a Swedish state-owned company with more than 20,000 employees, I designed the self-service flow that gives a team a repository with shared standards and a secure Azure environment in about seven minutes after one approval, and today I am the technical owner of the platform: the self-service flow, our Backstage developer portal and the Keycloak identity broker. [How it works →](https://antonsatt.com/platform-work.html)
 
 That code lives in Samhall's private organization, so what you see here is my own: hackathon builds, my own Kubernetes and small tools. Alongside the job I study DevOps Engineering at [Chas Academy](https://chasacademy.se/program/devops-engineer) (graduating 2027).
 
