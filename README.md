@@ -10,7 +10,7 @@ I build internal developer platforms. At Samhall AB, a Swedish state-owned compa
 
 That code lives in Samhall's private organization, so what you see here is my own: hackathon builds, my own Kubernetes and small tools. Alongside the job I study DevOps Engineering at [Chas Academy](https://chasacademy.se/program/devops-engineer) (graduating 2027).
 
-Happy at Samhall, and always up for a good conversation about DevOps, cloud, AI and security.
+Always up for a good conversation about DevOps, cloud, AI and security.
 
 ### Live
 
