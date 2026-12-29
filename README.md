@@ -71,6 +71,6 @@ Always up for a good conversation about DevOps, cloud, AI and security.
 
 - 🏆 Two 1st places: CarbonShift at the Grafana, HiQ and AWS hackathon (Nov 2025) and Are You Dead? in the Arduino challenge at MagasinX (Jul 2026)
 - AWS Certified Cloud Practitioner (Mar 2026)
-- Co-founded Chas Hack, Chas Academy's student hackathon, and volunteer at AI Engineering Stockholm events
+- Co-founded Chas Hack, Chas Academy's student hackathon, and volunteer at AI Engineering in Stockholm events
 
 [LinkedIn](https://www.linkedin.com/in/anton-satterkvist) · [antonsatt.com](https://antonsatt.com)
